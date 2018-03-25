@@ -6,6 +6,7 @@
 * Elie Zerbib
 
 <br/>
+
 ***
 <br/>
 
@@ -15,6 +16,7 @@ The team consists of both religious and non-religious, as well as men and women.
 As immigrants or children of immigrants, in addition to the wide variety of staff, we are aware of all the needs of the immigrant population, and each staff member can express his or her worldview and thus build a friendly system that will meet the needs of this population.
 
 <br/>
+
 ***
 <br/>
 
@@ -23,6 +25,7 @@ Qualita is a non-profit organization that helps French immigrants adapt into Isr
 * Our contact in the organization: Efraim Zenou.
 
 <br/>
+
 ***
 <br/>
 
@@ -30,6 +33,7 @@ Qualita is a non-profit organization that helps French immigrants adapt into Isr
 Qualita's CEO and volunteers.
 
 <br/>
+
 ***
 <br/>
 
@@ -42,6 +46,7 @@ Our way of working:
 * Be disciplined
 
 <br/>
+
 ***
 <br/>
 
@@ -57,6 +62,7 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
 
 <br/>
+
 ***
 <br/>
 
