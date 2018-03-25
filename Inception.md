@@ -3,11 +3,17 @@ Our team is working in Agile method. Every update in the product is presented an
 
 <br/>
 
+***
+<br/>
+
 ## Initial features list:
 * Sign in/sign up in both French and Hebrew
 * Choosing type of service (giving/receiving help)
 * Choosing service categories and filtering results
 
+<br/>
+
+***
 <br/>
 
 ## Initial planning:
