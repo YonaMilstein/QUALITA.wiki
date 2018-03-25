@@ -57,3 +57,10 @@ Our team is working in Agile method. Every update in the product is presented an
 
 ## Coding conventions:
 * Object Oriented code styling.
+
+<br/>
+
+***
+<br/>
+
+## Initial architecture:
