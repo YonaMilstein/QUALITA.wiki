@@ -1,4 +1,4 @@
-## Our team is composed by:
+## The team is composed by:
 * Yona Milstein
 * David Milstein
 * Igal Tenenboim
@@ -7,7 +7,7 @@
 
 ***
 
-## Our team's diversity:
+## Team's diversity:
 Our team consists of 3 people who were not born in Israel (2 of them are new French immigrants) and the other 2 are children of immigrants.
 The team consists of both religious and non-religious, as well as men and women.
 As immigrants or children of immigrants, in addition to the wide variety of staff, we are aware of all the needs of the immigrant population, and each staff member can express his or her worldview and thus build a friendly system that will meet the needs of this population.
