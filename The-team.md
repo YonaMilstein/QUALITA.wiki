@@ -45,3 +45,11 @@ Examples of unacceptable behavior by participants include the use of sexual lang
 Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
+
+***
+
+## Communication ways:
+* "Sprints" meetings on a weekly basis
+* Gitter chat
+* Whatsapp group (for emergency cases)
+* Meetings and Skype (communation with the client)
