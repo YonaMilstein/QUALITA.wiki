@@ -22,3 +22,13 @@ Qualita is a non-profit organization that helps French immigrants adapt into Isr
 
 ## Interested parties:
 Qualita's CEO and volunteers.
+
+***
+
+## The team's standards:
+We believe that it is important that our standards reflect the issues wich make a difference to the experience of the person using the service.
+Our way of working:
+* Accountability for high performance standards
+* Maintaining an open and honest communication
+* Trusting our teammates and the course staff
+* Be disciplined
