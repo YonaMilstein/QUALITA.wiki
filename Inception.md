@@ -24,3 +24,36 @@ Our team is working in Agile method. Every update in the product is presented an
 3. Deploying a BETA version using the Firebase services
 4. Receiving feedbacks from the panel and making adjustments
 5. Deploy the final version
+
+<br/>
+
+***
+<br/>
+
+## Risk management:
+| Risk | Severity | Response |
+|------|----------|----------|
+|Lack of profesional knowledge|High|Invest more time in learning about the development tools individually / consult the course staff more often|
+|Requierements change|Medium|Modular design of the application for easier modification if needed|
+|Lack of time / delays in project progress|Medium|Pre-categorize requirements by importance and conclude with the client on which of them can not be waived|
+|Faulty communication with the client|High|Increase number of meetings and numbers of contacts on the client's side|
+|Faulty communication between the team members|Medium|Schedule more face to face meetings / develop together as a group rather than individually|
+
+<br/>
+
+***
+<br/>
+
+## Development tools:
+* Angular 2
+* Visual Studio Code IDE
+* Git
+
+## Deployment:
+* Google Firebase
+
+## Code sharing:
+* GitHub
+
+## Coding conventions:
+* Object Oriented code styling.
