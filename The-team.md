@@ -5,6 +5,7 @@
 * Amichai Steiner
 * Elie Zerbib
 
+<br/>
 ***
 <br/>
 
@@ -13,6 +14,7 @@ Our team consists of 3 people who were not born in Israel (2 of them are new Fre
 The team consists of both religious and non-religious, as well as men and women.
 As immigrants or children of immigrants, in addition to the wide variety of staff, we are aware of all the needs of the immigrant population, and each staff member can express his or her worldview and thus build a friendly system that will meet the needs of this population.
 
+<br/>
 ***
 <br/>
 
@@ -20,12 +22,14 @@ As immigrants or children of immigrants, in addition to the wide variety of staf
 Qualita is a non-profit organization that helps French immigrants adapt into Israel by connecting veteran immigrants who have already been integrated in israeli society, with new immigrants who need assistance in every field of life.
 * Our contact in the organization: Efraim Zenou.
 
+<br/>
 ***
 <br/>
 
 ## Interested parties:
 Qualita's CEO and volunteers.
 
+<br/>
 ***
 <br/>
 
@@ -37,6 +41,7 @@ Our way of working:
 * Trusting our teammates and the course staff
 * Be disciplined
 
+<br/>
 ***
 <br/>
 
@@ -51,6 +56,7 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
 
+<br/>
 ***
 <br/>
 
