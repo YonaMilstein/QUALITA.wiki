@@ -6,6 +6,7 @@
 * Elie Zerbib
 
 ***
+<br/>
 
 ## Team's diversity:
 Our team consists of 3 people who were not born in Israel (2 of them are new French immigrants) and the other 2 are children of immigrants.
@@ -13,17 +14,20 @@ The team consists of both religious and non-religious, as well as men and women.
 As immigrants or children of immigrants, in addition to the wide variety of staff, we are aware of all the needs of the immigrant population, and each staff member can express his or her worldview and thus build a friendly system that will meet the needs of this population.
 
 ***
+<br/>
 
 ## Our client:
 Qualita is a non-profit organization that helps French immigrants adapt into Israel by connecting veteran immigrants who have already been integrated in israeli society, with new immigrants who need assistance in every field of life.
 * Our contact in the organization: Efraim Zenou.
 
 ***
+<br/>
 
 ## Interested parties:
 Qualita's CEO and volunteers.
 
 ***
+<br/>
 
 ## The team's standards:
 We believe that it is important that our standards reflect the issues wich make a difference to the experience of the person using the service.
@@ -34,6 +38,7 @@ Our way of working:
 * Be disciplined
 
 ***
+<br/>
 
 ## Code of conduct:
 As contributors and maintainers of this project, we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities.
@@ -47,6 +52,7 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
 
 ***
+<br/>
 
 ## Communication ways:
 * "Sprints" meetings on a weekly basis
