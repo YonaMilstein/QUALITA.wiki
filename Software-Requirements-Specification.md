@@ -25,6 +25,6 @@ link
 ### Additional Requirements
 
 ## User Interface Prototype
-<a href="https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG"><img src="https://user-images.githubusercontent.com/37341622/37867076-8dd22ec2-2fa4-11e8-80bd-670047d193ca.PNG" width="200" height="400"/></a>
+
 
 ## Requirements Table (optional)
