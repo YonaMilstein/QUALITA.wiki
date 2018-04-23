@@ -4,7 +4,7 @@
 
 ## Related Documentation
 * [Risk Management](https://github.com/YonaMilstein/QUALITA/wiki/Inception#risk-management)
-* [user manual](https://github.com/jce-il/project-template/wiki/user-manual)
+* [user manual](https://github.com/YonaMilstein/QUALITA/wiki/User-manual)
 * [sds](https://github.com/jce-il/project-template/wiki/sds)
 * [SDS Review Summary](https://github.com/jce-il/project-template/wiki)
 
