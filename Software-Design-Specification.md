@@ -1,59 +1,33 @@
-# Software Design Specification
+# SDS - Software Design Specification
 
-## Introduction
+## Introduction Document goals
 
-### Abstract
+## Related Documentation
+* [Risk Management](https://github.com/jce-il/project-template/wiki/inception#risk-management)
+* [user manual](https://github.com/jce-il/project-template/wiki/user-manual)
+* [sds](https://github.com/jce-il/project-template/wiki/sds)
+* [SDS Review Summary](https://github.com/jce-il/project-template/wiki)
 
-------
 
-### Document goals
-------
-### Main Capabilities
-------
+## UML Modeling
+(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-## Design Diagrams
+## Deployment Diagrams
 
-### Deployment Diagrams
+## CRC Cards & Class Diagrams
 
-------
-------
-### CRC Cards
 
-#### Admin
-------
-#### Home
-------
-#### App
-------  
+## Behaviour : Sequence and/or State Diagrams
 
-### Class Diagram
+## Persistence
 
-------
-------
+## Non-functional Requirements
 
-### State Chart
+### Security
 
-------
+## Initial Test Plan (optional)
 
-------
-## Data and General design
+## Wireframes
 
-### Data management
 
-------
-### Non-functional Requirements
-------
-### Risk management
 
-------
-
-### Initial Test Plan
-
-#### Unit Tests
-------
-#### Integration Testing
-------
-#### Usability
-------
-#### Bug Tracking
-------
