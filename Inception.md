@@ -45,7 +45,7 @@ Our team is working in Agile method. Every update in the product is presented an
 <br/>
 
 ## Development tools:
-* Angular 2
+* React native
 * Visual Studio Code IDE
 * Git
 
