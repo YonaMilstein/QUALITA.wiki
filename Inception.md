@@ -9,9 +9,10 @@ Our team is working in Agile method. Every update in the product is presented an
 <br/>
 
 ## Initial features list:
-* Sign in/sign up in both French and Hebrew
-* Choosing type of service (giving/receiving help)
-* Choosing service categories and filtering results
+* Live view of a video/audio broadcast 
+* General information about upcoming events and notifications
+* Search videos by categories or by keywords
+* On-demand access to all previously aired broadcasts 
 
 <br/>
 
