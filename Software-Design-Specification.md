@@ -7,7 +7,6 @@ In this document, we will provide several views of the system's design in order 
 -Planning correctly our application
 -Describing the scope of work
 -Divide the project into organized structures
--
 -Responding to risks
 
 
