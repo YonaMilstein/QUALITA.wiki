@@ -30,6 +30,10 @@ In this document, we will provide several views of the system's design in order 
 
 ## UML Modeling
 
+## CRC Cards & Class Diagrams
+
+![user](https://github.com/YonaMilstein/QUALITA/blob/master/image/user.PNG)
+![admin](https://github.com/YonaMilstein/QUALITA/blob/master/image/admin.PNG)
 ### StateChart Diagram:
 
 ![StateChart](https://github.com/YonaMilstein/QUALITA/blob/master/image/statechart.PNG)
@@ -38,11 +42,14 @@ In this document, we will provide several views of the system's design in order 
 
 ![Class Diagram](https://github.com/YonaMilstein/QUALITA/blob/master/image/classDiagram.PNG)
 
-## CRC Cards & Class Diagrams
 
 ## Persistence
+* The application's data and and items will be stored in a database placed at firebase. 
+* When the device is connected the database synchronizes the local data changes in real time.
 
 ## Non-functional Requirements
-
-
+* Direct video broadcast and VOD's video playlists will pull media from Youtube with Youtube's API.
+* Direct audio broadcast and VOD's audio playlists  will pull media from SoundCloud with SoundCloud's API.
+* The system will support the French language and will be suitable for people with a basic computer background.
+* The system will be compatible with Android and iOS.
 
