@@ -66,4 +66,4 @@ Our team is working in Agile method. Every update in the product is presented an
 
 ## Initial architecture:
 
-[[https://github.com/YonaMilstein/QUALITA/blob/master/image/inception%20diagram.png]]
+[[https://github.com/YonaMilstein/QUALITA/blob/master/image/Initial%20architecture.jpg]]
