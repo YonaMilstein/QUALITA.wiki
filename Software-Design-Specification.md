@@ -4,10 +4,21 @@
 This document will describe the system architecture and design of our project.
 In this document, we will provide several views of the system's design in order to:
 
--Planning correctly our application
--Describing the scope of work
--Divide the project into organized structures
--Responding to risks
+* Planning the system correctly and efficiently
+* Describing the scope of work
+* Checking correctness of software design
+* Divide the project into organized structures
+* Responding to risks
+
+## Main Product Features & Capabilities
+| | Capability |Description | Risk level |
+|-|-----------|------------|------------|
+| 1 |VOD video|the system will take a playlist from youtube| high|
+| 2 |Direct video|the system will take an online playlist from youtube| high|
+| 3 |VOD audio|the system will take a playlist from soundcloud and presents the list on the app| medium |
+| 4 |Direct audio|the system will take an online playlist from soundcloud and presents the list on the app| medium|
+| 5 |Dinamyc Admin Update|The client needs the source of participate and the category links to update them automaticly| low |
+| 6 | Search| Users can search video/audio by open search and category search | medium|
 
 
 ## Related Documentation
@@ -18,24 +29,20 @@ In this document, we will provide several views of the system's design in order 
 
 
 ## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-## Deployment Diagrams
+### StateChart Diagram:
+
+![StateChart](https://github.com/YonaMilstein/QUALITA/blob/master/image/statechart.PNG)
+
+### Class Diagram:
+
+![Class Diagram](https://github.com/YonaMilstein/QUALITA/blob/master/image/classDiagram.PNG)
 
 ## CRC Cards & Class Diagrams
-
-
-## Behaviour: Sequence and/or State Diagrams
 
 ## Persistence
 
 ## Non-functional Requirements
-
-## Security
-
-## Initial Test Plan (optional)
-
-## Wireframes
 
 
 
