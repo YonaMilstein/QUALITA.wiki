@@ -1,30 +1,12 @@
 # SRS - Software Requirements Specification
-### Prototype & Risk Status
-### [SRS-Review-Summary](https://github.com/YonaMilstein/QUALITA/wiki/SRS-review-summary)
+The project is a mobile app designed to stream video/audio from the non-profit organization QUALITA straight to the user's device.
+It eases the user's experience by providing a simple interface containing a navigation bar menu,
+where each button redirects the users to a specific "page" in the app.
 
-## Optional: SRS External Document:
-link
-
-## Introduction
-### Goal
-### Scope
-### Glossary
-### Overview
-
-## Use cases
-### Actor & Stakeholer Table
-### Main Use-case Diagram
-### UC1
-### UC2
-
-## User Stories
-
-## Other / Non-functioanl Requirements
-### Environmental Requirements
-### Hardware Requirements
-### Additional Requirements
-
-## User Interface Prototype
+The requirements are based on specifications from our contact in the QUALITA organization.
+The detailed SRS document is presented below:
 
 
-## Requirements Table (optional)
+[SRS External Document](https://github.com/YonaMilstein/QUALITA/blob/master/SRS/SRS-Qualita.docx) 
+<br/>
+To view the SRS file, please download it to your computer.
