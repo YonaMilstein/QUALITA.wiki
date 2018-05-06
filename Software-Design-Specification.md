@@ -20,17 +20,15 @@ In this document, we will provide several views of the system's design in order 
 | 5 |Dinamyc Admin Update|The client needs the source of participate and the category links to update them automaticly| low |
 | 6 | Search| Users can search video/audio by open search and category search | medium|
 
-
 ## Related Documentation
 * [Risk Management](https://github.com/YonaMilstein/QUALITA/wiki/Inception#risk-management)
 * [user manual](https://github.com/YonaMilstein/QUALITA/wiki/User-manual)
 * [sds](https://github.com/YonaMilstein/QUALITA/wiki/User-manual)
 * [SDS Review Summary](https://github.com/YonaMilstein/QUALITA/wiki)
 
-
 ## UML Modeling
 
-## CRC Cards & Class Diagrams
+### CRC Cards & Class Diagrams:
 
 ![user](https://github.com/YonaMilstein/QUALITA/blob/master/image/user.PNG)
 ![admin](https://github.com/YonaMilstein/QUALITA/blob/master/image/admin.PNG)
@@ -53,3 +51,5 @@ In this document, we will provide several views of the system's design in order 
 * The system will support the French language and will be suitable for people with a basic computer background.
 * The system will be compatible with Android and iOS.
 
+## Risk management
+The updated risk table can be found [here](https://github.com/YonaMilstein/QUALITA/wiki/Inception#risk-management).
