@@ -24,7 +24,7 @@ As immigrants or children of immigrants, in addition to the wide variety of staf
 
 ## Our client:
 Qualita is a non-profit organization that helps French immigrants adapt into Israel by connecting veteran immigrants who have already been integrated in israeli society, with new immigrants who need assistance in every field of life.
-* Our contact in the organization: Efraim Zenou.
+* Our contact in the organization: Ephraim Zenou.
 
 <br/>
 
