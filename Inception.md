@@ -34,6 +34,7 @@ Our team is working in Agile method. Every update in the product is presented an
 ## Risk management:
 | Risk | Severity | Response |
 |------|----------|----------|
+|Organization changes app request|High|Work twice as hard until we keep up with the other teams |
 |Lack of profesional knowledge|High|Invest more time in learning about the development tools individually / consult the course staff more often|
 |Requierements change|Medium|Modular design of the application for easier modification if needed|
 |Lack of time / delays in project progress|Medium|Pre-categorize requirements by importance and conclude with the client on which of them can not be waived|
