@@ -7,6 +7,6 @@ The requirements are based on specifications from our contact in the QUALITA org
 The detailed SRS document is presented below:
 
 
-[SRS External Document](https://github.com/YonaMilstein/QUALITA/blob/master/SRS/SRS-Qualita.docx) 
+[SRS External Document](https://github.com/YonaMilstein/QUALITA/blob/master/docs/SRS-Qualita.docx) 
 <br/>
 To view the SRS file, please download it to your computer.
