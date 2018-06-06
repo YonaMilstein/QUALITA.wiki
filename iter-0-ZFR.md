@@ -47,9 +47,28 @@ The prototype at this point includes the general application structure including
 
 ## Documentation
 
-### Meeting Summaries
+## Meeting Summaries
 
-Each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
+### סיכום פגישה עם לקוח
+
+#### פיצ'רים שצריך להוסיף: 
+* חיפוש וידיאו בערוץ יויטוב ספציפי לפי מילת מפתח 
+* שידור ישיר של אודיו
+* הצגת רשימת קבצי אודיו של הלקוח 
+#### שינויים ושיפורים ביחס לאב טיפוס
+* עיצוב 
+* פונקציונליות נגן 
+* מוזיקה תמשיך להתנגן ברקע לאחר שיוצאים מהאפליקציה 
+* הוספת עמוד וויקס במקום העמוד פרטיסיפייט הקיים 
+#### משימות שיש לצוות קעליטה:
+* ליצור דף וויקס לרטיסיפייט
+* הוספת מילות מפתח לסרטונים ביוטיוב 
+* לשלוח לצוות המפתח קישורים ותמונות עדכניות 
+#### נקודות לציון:
+* לשנות את הטקסט לצרפתית 
+* כל ממשק האפליקציה יתבצע בתוכו ללא "קפיצות" לקישורים חיצוניים 
+* פלייליסטים יופיעו לפי סדר העדכונים ולא באופן רנדומלי 
+
 
 ### Retrospective
 
