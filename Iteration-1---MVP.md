@@ -40,3 +40,11 @@ Each of us wrote his code on his own local computer while we performed the actua
 ### Code review
 During this iteration we encountered a module conflict between the pages and the tabs navbar.
 We overcame by researching online and code debugging.
+
+
+##Testing
+
+Testing all the pages to load, all buttons and navigation options functionality.
+
+
+### Next Iteration Planning
