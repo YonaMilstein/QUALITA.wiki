@@ -42,10 +42,10 @@ During this iteration we encountered a module conflict between the pages and the
 We overcame by researching online and code debugging.
 
 
-##Testing
+## Testing
 
 Testing all the pages to load, all buttons and navigation options functionality.
 
 
-###Next Iteration Planning
+## Next Iteration Planning
 [Iter 2](https://github.com/YonaMilstein/QUALITA/wiki/Iter-2)
