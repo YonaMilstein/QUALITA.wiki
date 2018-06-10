@@ -47,5 +47,5 @@ We overcame by researching online and code debugging.
 Testing all the pages to load, all buttons and navigation options functionality.
 
 
-### Next Iteration Planning
+###Next Iteration Planning
 [Iter 2](https://github.com/YonaMilstein/QUALITA/wiki/Iter-2)
