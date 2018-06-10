@@ -42,7 +42,7 @@ Each iteration estimation is set in [each milestone]()
 
 ## Prototype
 
-The prototype at this point includes the general application structure including the dedicated ionic framework to build the application as a multi-platform program. The prototype shows the basic idea for the home page and allows navigation between other pages. The prototype can be seen in our [live deployment]()
+The prototype at this point includes the general application structure including the dedicated ionic framework to build the application as a multi-platform program. The prototype shows the basic idea for the home page and allows navigation between other pages. The prototype can be seen in our [Live development](https://github.com/YonaMilstein/QUALITA/blob/master/Prototype1.vp)
 
 
 ## Documentation
