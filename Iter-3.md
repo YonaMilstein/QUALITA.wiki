@@ -46,9 +46,9 @@ We overcame by researching online and code debugging.
 ## Testing
 
 Pages load, buttons and navigation options functionality.<br/>
-Players and videos. <br/>
-Search video by name and by theme.
+Players and audio. <br/>
+Audio keeps playing after sending the app to the background or changing page.
 
 
 ## Next Iteration Planning
-[Iter 3](https://github.com/YonaMilstein/QUALITA/wiki/Iter-3)
+[Iter 4](https://github.com/YonaMilstein/QUALITA/wiki/Iter-3)
