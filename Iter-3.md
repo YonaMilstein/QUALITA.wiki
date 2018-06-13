@@ -51,4 +51,4 @@ Audio keeps playing after sending the app to the background or changing page.
 
 
 ## Next Iteration Planning
-[Iter 4](https://github.com/YonaMilstein/QUALITA/wiki/Iter-3)
+[Iter 4](https://github.com/YonaMilstein/QUALITA/wiki/Iter-4)
