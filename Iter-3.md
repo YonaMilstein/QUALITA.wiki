@@ -47,10 +47,11 @@ We overcame by researching online and code debugging.
 
 
 ## Testing
+### Manual test:
+- audio keeps working after leaving audio page or sending the app to background <br/>
+- all pages load correctly <br/>
+- buttons and navigation options are functional
 
-Pages load, buttons and navigation options functionality.<br/>
-Players and audio. <br/>
-Audio keeps playing after sending the app to the background or changing page.
 
 
 ## Next Iteration Planning
