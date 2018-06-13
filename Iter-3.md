@@ -30,6 +30,9 @@ Due to lack of time, we'll have to finish this iteration in two weeks.
 *(כמה נק לשיפור בעניין העיצוב (שינוי תמונות רקע, שינוי צורת כפתרים וכו<br/>
 
 ## Retrospective 
+Due to the inability to work with SoundCloud API, we did the following instead of the original goals:
+-Embed a Wix page with the organization's audio files
+-Embed the organization's live stream player
 
 ### Process
 All the tasks have been closed, we handled successfully all of the issues and struggles we encountered along the way, besides the integration of SoundCloud player. For this issue, we decide to inject a Wix page instead as agreed with the customer.
