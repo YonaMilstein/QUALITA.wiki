@@ -60,10 +60,15 @@ We overcame by researching online and code debugging.
 
 
 ## Testing
+### Manual test:
+- check that search by themes cards correctly work and displays correct results according to the actual youtube channel <br/>
+- check that search by keywords correctly work and displays correct results according to the actual youtube channel <br/>
+- check that the relevant playlists are displaying <br/>
+- check that the relevant videos inside said playlists are displaying <br/>
+- check that all the videos correctly play <br/>
+- all pages load correctly <br/>
+- buttons and navigation options are functional <br/>
 
-Pages load, buttons and navigation options functionality.<br/>
-Players and videos. <br/>
-Search video by name and by theme.
 
 
 ## Next Iteration Planning
