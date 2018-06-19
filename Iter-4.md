@@ -7,6 +7,7 @@ In this iteration we will work on:
 - search more than 50 videos
 - double back bug
 - create a final apk version for android and iOS
+- run tests and debugging 
 
 ## Team Roles
 
@@ -28,7 +29,8 @@ Due to lack of time, we'll have to finish this iteration in one week.
 ## Retrospective 
 
 ### Process
-All the tasks have been closed, we handled successfully all of the issues.
+All the tasks have been closed, except for a minor bug - in the participate page, when we navigate to another tab-page and then come back to the participate page, the url collapses.
+We handled successfully all the rest of the issues.
 
 ### Code review
 During this iteration we encountered:
@@ -38,6 +40,15 @@ We overcame by researching online and code debugging.
 
 ## Testing
 ### Manual tests:
-* check that only one pop occures when we click back from a video
+* check that only one pop occurs when we click back from a video
+* check that if we navigate to another tab-page from video-page, we pop back to the playlist-page
 * check that all the videos appear
-* check that if we navigate from a video,to a tab page, the video will pop to the videos list 
+* check that the back from a video in the search-page pops back to the search
+* check that the live audio player keeps running in the background
+* check that the video player continues to play constantly without closing the screen
+* compare all search results with the actual youtube channel
+* compare all videos/playlists results in the replay-page with the actual youtube channel
+* stress tests
+* copy past into the search
+* delete input from the search
+
