@@ -4,6 +4,9 @@ In this iteration we will work on:
 - embed Wix Participate page
 - design fixes
 - player fullscreen functionality
+- search more than 50 videos
+- double back bug
+- create a final apk version for android and iOS
 
 ## Team Roles
 
@@ -19,19 +22,22 @@ Due to lack of time, we decided to meet frequently, and work on the app together
 
 ## Total Estimation
 
-Due to lack of time, we'll have to finish this iteration in two weeks.
+Due to lack of time, we'll have to finish this iteration in one week.
 
 
 ## Retrospective 
 
-
 ### Process
-
+All the tasks have been closed, we handled successfully all of the issues.
 
 ### Code review
-
-
+During this iteration we encountered:
+* operating with the iOS system
+* double back bug
+We overcame by researching online and code debugging.
 
 ## Testing
 ### Manual tests:
-
+* check that only one pop occures when we click back from a video
+* check that all the videos appear
+* check that if we navigate from a video,to a tab page, the video will pop to the videos list 
