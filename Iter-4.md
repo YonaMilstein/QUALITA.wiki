@@ -52,3 +52,18 @@ We overcame by researching online and code debugging.
 * copy past into the search
 * delete input from the search
 
+## Project summary
+### Delivery:
+We delivered an android apk version to our client. It is currently running on several devices in the organization. 
+After we receive a confirmation that all is in place, we will publish an apk for both android and ios.
+### Project-wide retrospective
+#### Lessons and conclusions
+Due to our traumatizing event, which is that our client changed our application completely after a month of very hard and intense work, Planning ahead and giving a big thought to our risk management table would've helped us recover more quickly and efficiently.
+### Content from course lecture
+We designed an UML class diagram like we learned in class. The UML class diagram helped us a lot along the project and during the proccess of designing the UML we had a better understanding of the project. For example: we used the UML to see which classes can and should inherit from which class.
+### Work process
+Once a week all of the group met for a 14 hour session and that was where the main progress happened. <br/>
+Once every 2 weeks, we updated our client and got the relavent rejects. <br/>
+Once evry 4 weeks, we met with Eran, presented our app, and got his rejects.
+### Testing
+All along the code writing we made scenarios testing to check if owe code does what it suppose to do. We didn't get the chance to do a full workup to the system and check it with all the data.
